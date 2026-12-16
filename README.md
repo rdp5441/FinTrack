@@ -42,3 +42,12 @@ Date and Transactions formatting must be proper
 3. Use the template Transactions.txt or make your own
 4. Make sure FinalProject.py and the transaction file are in the same directory
 5. Run the Python file in the terminal with python3 FinalProject.py or use a Python interpreter
+
+### Screenshots
+
+File Transactions - Demo shows loading data and viewing transactions
+Overbudget - Demo shows category summary with an over-budget flag triggered
+Matrix - Demo shows the monthly matrix
+Refund - Demo shows the two-pointer refund match finding a real pair
+Binary Search - Demo shows the recursive date search returning a correct result
+Session - Demo shows save and successful load of that save
