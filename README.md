@@ -1,11 +1,11 @@
 # FinTrack
 Final Project
 
-###Description:
+### Description:
 
 FinTrack is a command-line personal finance application. It reads a user's transaction history from a data file, categorizes spending, tracks budgets per category, flags overspending, reconciles refunds against purchases, and produces human-readable reports.
 
-###Features List:
+### Features List:
 
 1. Load transactions from file - Doesn't output anything but reads and parses fetched data from file to program
 2. View all transactions - Outputs all transactions found in the specified file in option 1
@@ -20,7 +20,7 @@ FinTrack is a command-line personal finance application. It reads a user's trans
 11. Load session - Loads a session from a file
 12. Quit - Exits the program
 
-###File Formatting
+### File Formatting
 
 Dates should be entered in the following format:
 MM/DD/YYYY
@@ -29,13 +29,13 @@ Transactions txt file should be in the following format:
 
 Date, Description, Category, Amount
 
-###Limitations
+### Limitations
 
 Not a GUI Program
 Incorrect file names will throw an error
 Date and Transactions formatting must be proper
 
-###Installation
+### Installation
 
 1. Install Python 3 on your computer
 2. Download FinalProject.py
