@@ -45,9 +45,9 @@ Date and Transactions formatting must be proper
 
 ### Screenshots
 
-File Transactions - Demo shows loading data and viewing transactions
-Overbudget - Demo shows category summary with an over-budget flag triggered
-Matrix - Demo shows the monthly matrix
-Refund - Demo shows the two-pointer refund match finding a real pair
-Binary Search - Demo shows the recursive date search returning a correct result
-Session - Demo shows save and successful load of that save
+- **File Transactions** - Demo shows loading data and viewing transactions.
+- **Overbudget** - Demo shows category summary with an over-budget flag triggered.
+- **Matrix** - Demo shows the monthly matrix.
+- **Refund** - Demo shows the two-pointer refund match finding a real pair.
+- **Binary Search** - Demo shows the recursive date search returning a correct result.
+- **Session** - Demo shows save and successful load of that save.
